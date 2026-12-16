@@ -1,47 +1,34 @@
-/spl                 emmc      /dev/block/mmcblk0boot0              flags=display=spl;slotselect
-/spl_bk              emmc      /dev/block/mmcblk0boot1              flags=display=spl_bk
-/uboot               emmc      /dev/block/by-name/uboot             flags=display=uboot;slotselect
-/sml                 emmc      /dev/block/by-name/sml               flags=display=sml;slotselect
-/tos                 emmc      /dev/block/by-name/trustos           flags=display=tos;slotselect
-/teecfg              emmc      /dev/block/by-name/teecfg            flags=display=teecfg;slotselect
-/vbmeta              emmc      /dev/block/by-name/vbmeta            flags=display=vbmeta;slotselect
-/vbmeta_system       emmc      /dev/block/by-name/vbmeta_system     flags=display=vbmeta_system;slotselect
-/vbmeta_vendor       emmc      /dev/block/by-name/vbmeta_vendor     flags=display=vbmeta_vendor;slotselect
-/dtbo                emmc      /dev/block/by-name/dtbo              flags=display=dtbo;slotselect
-/ltedsp              emmc      /dev/block/by-name/l_ldsp            flags=display=ltedsp;slotselect
-/ltegdsp             emmc      /dev/block/by-name/l_gdsp            flags=display=ltegdsp;slotselect
-/lteagdsp            emmc      /dev/block/by-name/l_agdsp           flags=display=lteagdsp;slotselect
-/ltecdsp             emmc      /dev/block/by-name/l_cdsp            flags=display=ltecdsp;slotselect
-/ltemodem            emmc      /dev/block/by-name/l_modem           flags=display=ltemodem;slotselect
-/ltefixnv1           emmc      /dev/block/by-name/l_fixnv1          flags=display=ltefixnv1
-/ltefixnv2           emmc      /dev/block/by-name/l_fixnv2          flags=display=ltefixnv2
-/ltedeltanv          emmc      /dev/block/by-name/l_deltanv         flags=display=ltedeltanv;slotselect
-/lteruntimenv1       emmc      /dev/block/by-name/l_runtimenv1      flags=display=lteruntimenv1
-/lteruntimenv2       emmc      /dev/block/by-name/l_runtimenv2      flags=display=lteruntimenv2
-/wcnmodem            emmc      /dev/block/by-name/wcnmodem          flags=display=wcnmodem;slotselect
-/gnssmodem           emmc      /dev/block/by-name/gnssmodem         flags=display=gnssmodem;slotselect
-/pmsys               emmc      /dev/block/by-name/pm_sys            flags=display=pmsys;slotselect
-/misc                emmc      /dev/block/by-name/misc              flags=display=misc
-/boot                emmc      /dev/block/by-name/boot              flags=display=boot;slotselect
-/persist             emmc      /dev/block/by-name/persist           flags=display=persist
-/logo                emmc      /dev/block/by-name/logo              flags=display=logo
-/fbootlogo           emmc      /dev/block/by-name/fbootlogo         flags=display=fbootlogo
-/miscdata            emmc      /dev/block/by-name/miscdata          flags=display=miscdata
-/system              erofs     system                               flags=display=system;logical;slotselect
-/system              ext4      system                               flags=display=system;logical;slotselect
-/system_ext          erofs     system_ext                           flags=display=system_ext;logical;slotselect
-/vendor              erofs     vendor                               flags=display=vendor;logical;slotselect
-/odm                 erofs     odm                                  flags=display=odm;logical;slotselect
-/product             erofs     product                              flags=display=product;logical;slotselect
-/vendor_dlkm         erofs     vendor_dlkm                          flags=display=vendor_dlkm;logical;slotselect
-/system_dlkm         erofs     system_dlkm                          flags=display=system_dlkm;logical;slotselect
-/tranfs              ext4      /dev/block/by-name/tranfs            flags=display=tranfs
-/metadata            f2fs      /dev/block/by-name/metadata          flags=display=metadata
-/metadata            ext4      /dev/block/by-name/metadata          flags=display=metadata
-/data                f2fs      /dev/block/by-name/userdata          flags=display=data
-/cache               f2fs      /dev/block/by-name/cache             flags=display=cache
-/cache               ext4      /dev/block/by-name/cache             flags=display=cache
-/tranfs              ext4      /dev/block/by-name/tranfs            flags=display=tranfs
-/mnt/vendor          ext4      /dev/block/by-name/prodnv            flags=display=vendor
-/storage/sdcard0     vfat      /dev/block/mmcblk1p1                 flags=display=sdcard0
-/miscdata            emmc      /dev/block/by-name/miscdata          flags=display=miscdata
+# mount point       fs type  block device                         flags
+/system_root        erofs    system                               flags=display="System";backup=1;logical;slotselect
+/system_root        ext4     system                               flags=display="System";backup=1;logical;slotselect
+/system_ext         erofs    system_ext                           flags=display="System Ext";backup=1;logical;slotselect
+/vendor             erofs    vendor                               flags=display="Vendor";backup=1;logical;slotselect
+/odm                erofs    odm                                  flags=display="ODM";backup=1;logical;slotselect
+/product            erofs    product                              flags=display="Product";backup=1;logical;slotselect
+/vendor_dlkm        erofs    vendor_dlkm                          flags=display="Vendor DLKM";backup=1;logical;slotselect
+/system_dlkm        erofs    system_dlkm                          flags=display="System DLKM";backup=1;logical;slotselect
+
+/data               f2fs     /dev/block/by-name/userdata          flags=display="Data";backup=1;fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized;keydirectory=/metadata/vold/metadata_encryption
+/metadata           f2fs     /dev/block/by-name/metadata          flags=display="Metadata";backup=1
+/metadata           ext4     /dev/block/by-name/metadata          flags=display="Metadata";backup=1
+/cache              f2fs     /dev/block/by-name/cache             flags=display="Cache";backup=1
+/cache              ext4     /dev/block/by-name/cache             flags=display="Cache";backup=1
+
+/boot               emmc     /dev/block/by-name/boot              flags=display="Boot";backup=1;slotselect
+/init_boot          emmc     /dev/block/by-name/init_boot         flags=display="Init Boot";backup=1;slotselect
+/vendor_boot        emmc     /dev/block/by-name/vendor_boot       flags=display="Vendor Boot";backup=1;slotselect;flashimg=1
+/dtbo               emmc     /dev/block/by-name/dtbo              flags=display="DTBO";backup=1;slotselect
+/vbmeta             emmc     /dev/block/by-name/vbmeta            flags=display="VBMeta";backup=1;slotselect
+/vbmeta_system      emmc     /dev/block/by-name/vbmeta_system     flags=display="VBMeta System";backup=1;slotselect
+/vbmeta_vendor      emmc     /dev/block/by-name/vbmeta_vendor     flags=display="VBMeta Vendor";backup=1;slotselect
+/super              emmc     /dev/block/by-name/super             flags=display="Super";backup=1
+/misc               emmc     /dev/block/by-name/misc              flags=display="Misc";backup=1
+/persist            emmc     /dev/block/by-name/persist           flags=display="Persist";backup=1
+/prodnv             ext4     /dev/block/by-name/prodnv            flags=display="Product NV";backup=1
+/tranfs             ext4     /dev/block/by-name/tranfs            flags=display="Transsion";backup=1
+/miscdata           emmc     /dev/block/by-name/miscdata          flags=display="Miscdata";backup=1
+/l_fixnv1           emmc     /dev/block/by-name/l_fixnv1          flags=display="Modem NV 1";backup=1
+/l_fixnv2           emmc     /dev/block/by-name/l_fixnv2          flags=display="Modem NV 2";backup=1
+
+/external_sd        vfat     /dev/block/mmcblk1p1 /dev/block/mmcblk1 flags=display="Micro SD";storage;wipeingui;removable
+/usb_otg            auto     /dev/block/sda1 /dev/block/sda       flags=display="USB OTG";storage;wipeingui;removable

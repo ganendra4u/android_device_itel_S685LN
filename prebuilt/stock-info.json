@@ -1,0 +1,878 @@
+{
+  "components": {
+    "prebuilt/dtb.img": {
+      "sha256": "9bded7f173b287c84dc612efe838235702810a0bf1c17b5bc36f5bd82d355438",
+      "size": 134120
+    },
+    "prebuilt/dtb/ums9230_S685LNV.dtb": {
+      "sha256": "9bded7f173b287c84dc612efe838235702810a0bf1c17b5bc36f5bd82d355438",
+      "size": 134120
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.uis7863_6h10": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.uis7863_6h10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.uis7865_6h10": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.uis7865_6h10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_14c10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_1h10": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_1h10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_4h10": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_4h10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_6h10": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_6h10_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_A673L_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_A675L_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_A676L_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_C681L": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_C681LN": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_KL4VSLIM": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_KL4_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_KM4_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_KM4s_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_KN3": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_S685LNV": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_S686LNV": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_X6725B": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_X6725C": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_X6725D_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_X6725E_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/first_stage_ramdisk/fstab.ums9230_X6725_go": {
+      "sha256": "eb4d00bb94382cc3dbbfcba58713933802f6068a6f7ad1e2dfd0d819e76eb4bb",
+      "size": 1272
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/agdsp_pd.ko": {
+      "sha256": "cb24bf7c4b6fb63b6c57374ef547005c60607054aee4843d7ba3246c65bdd5c2",
+      "size": 44264
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/apsys-dvfs.ko": {
+      "sha256": "a0def54996ff1b5737c80f3422b749e31d2107f4dbcfaa0919ef666a6a89bb2c",
+      "size": 338024
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/audio-dsp-dump.ko": {
+      "sha256": "4c4cddff3bde0d5d7c504ace046f93f2eaa98b912196b30199b32a490d725563",
+      "size": 90680
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/audio-pipe.ko": {
+      "sha256": "1735c7ed6d091d63e37282ddd599efe3f1073d8829ddfa73bb72cc99877a0a6d",
+      "size": 50424
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/audio_mem.ko": {
+      "sha256": "e52038715ef1d8f4032add6ef33108f6288a932a546e55f9c33415bfe524b578",
+      "size": 52904
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/audio_sipc.ko": {
+      "sha256": "b8585a6ac52bca46f93400e696c153e446e356fb618fcc73d6d9989525ab41aa",
+      "size": 97632
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/clk-sprd.ko": {
+      "sha256": "6ce4fa748b1fc5a8e4283eff24bdd8ac001574346b80de0dddb177db2174383b",
+      "size": 43296
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/cma_heap.ko": {
+      "sha256": "b359067aa53ab711bf91eaf013e1ae122af9a15258f599bdc49b0106fc0db16b",
+      "size": 45432
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/core.ko": {
+      "sha256": "9915738a3c72bfd6157e3aa1adcd43ba788aab0e64b39053995f7e1def41d572",
+      "size": 20312
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/et5904.ko": {
+      "sha256": "443b713bcdd441efd20ef0fc04b42fef928757be06a15b2d80ef9c5a8aa5c78c",
+      "size": 54168
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/extcon-usb-gpio.ko": {
+      "sha256": "ba6cfd3206b9afb0a6d23b50835c8f342d6bc121183b755ad9398c3269d14045",
+      "size": 20992
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/flash_ic_ocp8137.ko": {
+      "sha256": "52bb249c05c5c3393fedb520413b3d74d5b6d03f73b0ab17789cce6b564bbc38",
+      "size": 29512
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/focaltech_fp.ko": {
+      "sha256": "05478fff3ad81722bf4fb79ac50af1648fb0aa91890f03a1d86195a36bc89f54",
+      "size": 156640
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/focaltech_ft8725_spi_ts.ko": {
+      "sha256": "669af7cf2d2dec7d140bbf9da07cc47a9dff5a5105beeec159ac0b3f8d44432e",
+      "size": 252912
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/focaltech_ft8756_spi_ts.ko": {
+      "sha256": "d982c204e07ac3f4580866fa9f8d501fa7b98d5c874e8189f95a55874cd72fa2",
+      "size": 401944
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/fpsensor_fp.ko": {
+      "sha256": "036f5cf8a27b4cc7bde72131d4182d01ae39a7c761708a21f86a0b7bbba63512",
+      "size": 63872
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/goodix_fp.ko": {
+      "sha256": "4ab2e7d61557211ce7db9ba24307eb951348d0697851d743b6b9885f81bd8a6a",
+      "size": 68504
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/gpio-eic-sprd.ko": {
+      "sha256": "ff6d4aa1d09a976b6e513d49fbbe25779a0d2a13994fa5c9dfc1c10bd09b9fa2",
+      "size": 34000
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/gpio-pmic-eic-sprd.ko": {
+      "sha256": "764b6940270ff9744ec6bebca417b15089e63fa70b7ee1dda4b0ab279f3ef9f1",
+      "size": 22408
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/gpio-sprd.ko": {
+      "sha256": "5b827c67cdf3016bfe01d95706bd53610f0b15c4718f104f123bbfcbb2d1919a",
+      "size": 23232
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/gpio.ko": {
+      "sha256": "54480eddbad0b4a534f50bffbdd851ea053b4bb0a583cbb7903bdb2f11c631af",
+      "size": 19968
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/i2c-sprd-hw-v2.ko": {
+      "sha256": "3fea21b0763c0b0f17eaf62426e4b28d8d8c7089a25aed171f88d8eb22d93e35",
+      "size": 29456
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/i2c-sprd.ko": {
+      "sha256": "7f1a46dc7692de6135c28ced93a6920a2a125fe7db1d3da52b96a58ff7506b52",
+      "size": 44704
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/iolimit.ko": {
+      "sha256": "24afe5d8c13549027bc87e18ad1aa3f61eb752e59ac1d3e88396ee91a327447b",
+      "size": 33032
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ion_ipc_trusty.ko": {
+      "sha256": "dd2498a8755c184ff2b22559a6676828b06954daaefafaa42bac6c3b4dea9ae3",
+      "size": 23552
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ir-spi.ko": {
+      "sha256": "25f05e6d9c16d87914fe7e66401b3f1ae20f1bd07776087c84dd1a293103f9f3",
+      "size": 22600
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/jpg.ko": {
+      "sha256": "da9ed35257e6053cd22cad3b3576a0db9f76f2fd0250165fe68f3d9ecac9fd9e",
+      "size": 90744
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/leds-sc27xx-bltc.ko": {
+      "sha256": "02d4875a668cb06c4cba397cf3fa48f87b9ec0c7c7558d2e986c0e0eb379461f",
+      "size": 23784
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ledtrig-pattern.ko": {
+      "sha256": "46a0724725db1b986cdc16ddab39857a37c44972f177fc3e5e117e131f268e6b",
+      "size": 23048
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/mcdt_hw_r2p0.ko": {
+      "sha256": "0f49f8695a941e3296d7b713f434ef9164419d56971755740d80dc0b8818a5c6",
+      "size": 61672
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/microarray_fp.ko": {
+      "sha256": "d0476136f2617c765fc54ca3b8cebac9e1faa956ee5483e795fb6e40d60a6e57",
+      "size": 53888
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/mmc_hsq.ko": {
+      "sha256": "890027379ae285919dc1d85ce165aad83a992cb376619bb5573f3da75caf217c",
+      "size": 22360
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/mmc_swcq.ko": {
+      "sha256": "b7d86334aa04c1a945238b7399b2962674d2f54e0575700da69e89a9765683d4",
+      "size": 118928
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules.alias": {
+      "sha256": "e267308442908e77e64254755a4620d9f30e7b5f296c2ffbb99f976cd82642b4",
+      "size": 19458
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules.dep": {
+      "sha256": "4518db213b7bce61b7531bd5d0b95a298ec3dac9e78deb3921878dd7b5872c0a",
+      "size": 16372
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules.load": {
+      "sha256": "fef460178f0a75f2114674cac541987ded386d78ad81214a537bae56f9d2a904",
+      "size": 1276
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules.load.recovery": {
+      "sha256": "5d7e739adf29e6d107ba0bd8fcaa786fb395f28f14efde86f27dc86f17eb5ede",
+      "size": 2990
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules.softdep": {
+      "sha256": "ac2de753255c506934be29e69261f1485f51ee9cf9c2bf467bcc0c4cf95f8713",
+      "size": 55
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/modules_interface.ko": {
+      "sha256": "ea3ee8dc70a603109da8335dcdcf2014aaef31a2b828ee8f6c154fe86a2c5fbf",
+      "size": 14464
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/musb_hdrc.ko": {
+      "sha256": "24b450de36cd949c5284a0eec8f680718663451fca7bdf8d1263b9a4cd7be94f",
+      "size": 526192
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/musb_sprd.ko": {
+      "sha256": "324f6da496957d18bf4b621c92320aff2e46cae83f8da0046da7f3190c1d1159",
+      "size": 130800
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/native_hang_monitor.ko": {
+      "sha256": "be83e822583c95e0307dcd2c59a09cf5bb2389f43490f16f08e68b97ffc07619",
+      "size": 64648
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/novatek_nt36528_spi_ts.ko": {
+      "sha256": "cc504de0dfb0a79a7e0a05c4e201d18b65db1dab7cfd2c474f567c5b52d65e8a",
+      "size": 449848
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ntfs3.ko": {
+      "sha256": "322069d4555f2a769067a58f445e6e5c0841a69e5a8d2b9dfd373920d9d82ee4",
+      "size": 474440
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/nvmem-sc27xx-efuse.ko": {
+      "sha256": "be1341203b07aef09fab7742e35bc94189ea25dd5cffa1589bdd535966e6c196",
+      "size": 20120
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/nvmem_sprd_cache_efuse.ko": {
+      "sha256": "47468dc2bbb82e6ce382d778c60b324e9154507aafeab6ae339073b64d473c56",
+      "size": 15896
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/nvmem_sprd_efuse.ko": {
+      "sha256": "c2788eff284eebdeae24364da2c8ff9f0b986d73175d177d753efc0078cec366",
+      "size": 21736
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/nvt_nt36xxx_spi_ts.ko": {
+      "sha256": "52958f10b38f7ea6be8696d8c4931f42a22af6b5848027c571dc5aaef5bead9a",
+      "size": 111808
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/phy-sprd-commonphy.ko": {
+      "sha256": "7b443742a75cc3eac57e1712b77c8d476e95af096eae187a1303a9c675e6d59b",
+      "size": 14168
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/phy-sprd-qogirl6.ko": {
+      "sha256": "9b3f31e3b9ca543f40a32bff60a5d423ce9afefe27a31313b09b7f0655dd51b8",
+      "size": 42864
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/pinctrl-sprd-qogirl6.ko": {
+      "sha256": "b01d2fd6670be721833b2a0b2b9f48e445748ed6baf8f16b552c89f07df4d43b",
+      "size": 47920
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/pinctrl-sprd.ko": {
+      "sha256": "72fd366b5add80efd693f4c136f93653fec77d2682c28a54026bf78fcadf58e9",
+      "size": 33256
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/pinctrl.ko": {
+      "sha256": "7348b8d6ab6756f969c30cc5a536e6553d0df3fbe423aac3bcaca48a4086f0b2",
+      "size": 17952
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/printk_cpuid.ko": {
+      "sha256": "01afdb5a1047a95abfbd89df26dd4b8471c0836739b9bbe6bd95be103c0bb45e",
+      "size": 14320
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/pwm-sprd.ko": {
+      "sha256": "97193823d6a834aed485c70ad033824ff6c7dbdef40332eecae661dd31914fc1",
+      "size": 20456
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/regmap-hook.ko": {
+      "sha256": "8035c5dfb92d199cd563d1112a084de9bd6c2d7983a2082d372abf283bbf250e",
+      "size": 12488
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/rpmb.ko": {
+      "sha256": "d518e5aa7468d848d5d205eb16dbd16989f113e276e1238d3bc5351ad6305da7",
+      "size": 54488
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/rtc-sc27xx.ko": {
+      "sha256": "0e936b723c587c849ea15dd4660f51fc593665f76cc0b9b6351217fdc1f95af3",
+      "size": 34296
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sblock_bridge.ko": {
+      "sha256": "0c510f5d62fb6db56d316ab2f78577f341b1a904784ed500a0cd027e8298b346",
+      "size": 22680
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sbuf_bridge.ko": {
+      "sha256": "9afed4bea9500c82bc0665e07b5e297da44c4916b17fdaebaddd14e6f42296be",
+      "size": 23600
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc2730-regulator.ko": {
+      "sha256": "433f366ef614c116d54da27faa97fbd31f5c7fd72f997fa6c2628655f653cd08",
+      "size": 40848
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx-poweroff.ko": {
+      "sha256": "bb6f7f4cbc2d02a2a067a87536ee2d5b63b7a1c04f4a800ca4de830ed1bac132",
+      "size": 21648
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx-vibra.ko": {
+      "sha256": "7f2056588ccd863675ec99c2f76dcaba23a78658143d1da61d23acf5f55eea1f",
+      "size": 17248
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx_adc.ko": {
+      "sha256": "74014c071f738b30e1491ec6b8996ff4a54d2580c3064b8ab6f6aa1ff4a6b6d8",
+      "size": 73064
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx_fuel_gauge.ko": {
+      "sha256": "595f0eb6004c920078fffe80a520c18bc58c170b362430c4cec6f576ff6332ec",
+      "size": 221936
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx_pd.ko": {
+      "sha256": "b4267bd8b2958fe93fb46cd9c21b710000896e4dd712f4d255c1674fe9551ea5",
+      "size": 87248
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc27xx_typec.ko": {
+      "sha256": "3fa4331a674510e0eb9cda2facd5c2d7d606eb14a80d3e2bc632525cf3eacff5",
+      "size": 52728
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sc8950-charger.ko": {
+      "sha256": "0711e995be766d98740d38bb855e7163a4f616d2ce577932f2a7ddce4a10ea2e",
+      "size": 81400
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sdcard_debug.ko": {
+      "sha256": "171791f09b4b5c671d22613479f0ea3b1ba5230d376e982e6bb8f0c5d86f2993",
+      "size": 24856
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sdhci-sprd-mod.ko": {
+      "sha256": "a275c8f75e3adb085055d2120358fd2520f0497771315a94ece0c2c4d211eb17",
+      "size": 326040
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sensorhub.ko": {
+      "sha256": "329cb97762faa89e0ab19d54e30ea5d483ce7fdf14cd50460bf6d204489f585f",
+      "size": 91376
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/seth.ko": {
+      "sha256": "f9b54cdbb2d091b02f6825a6e96d2119c7367451f3d0f0a5e113c09f9554e098",
+      "size": 66040
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sgm41516_charger.ko": {
+      "sha256": "18d7b2754bee691b2117ba480595b06e12b66bc4f924129809b7e2c54514d642",
+      "size": 59712
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/shutdown_detect.ko": {
+      "sha256": "be7afb38b6f4901a99df558ecc03db550b7b9d72fe569f793e413a2bbcef5eea",
+      "size": 26912
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/silead_fp.ko": {
+      "sha256": "b83902cb1c4b04030559166aa7bf06c3d197aa8600165efc4d6c086751318edc",
+      "size": 72384
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sipc-core.ko": {
+      "sha256": "92ae75ddcf88de95a0df87268bc778e526c8f11eae23f9c79cdc894923d28d7c",
+      "size": 266632
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sipx.ko": {
+      "sha256": "504b42a1e3afc5eda477a55bd0d21804ef1134de1db93033a25f4a8d5f641728",
+      "size": 70200
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/slog_bridge.ko": {
+      "sha256": "ade22c68d6c4160e1d81bb5169d90b938acb9e194ecb016369c47332d7185a0d",
+      "size": 37176
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-pa-aw87xxx.ko": {
+      "sha256": "58b6ff62662d8d43cd27a980e0d04819446d5d01fbd8b4fc4e706a76cd204cc5",
+      "size": 304216
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-card.ko": {
+      "sha256": "02ff12cf189d025ad4935f587f4980ec0bfd357d11be99ab5a5e3a3f6819bf7e",
+      "size": 165720
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-codec-sc2730-power-dev.ko": {
+      "sha256": "2e8bb5b39228b9501f3a6efb0eeb22b0d6299c9bd9f194d006552100b7ca037f",
+      "size": 27032
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-codec-sc2730-power.ko": {
+      "sha256": "f077873f4ccb5a83f918377b1aca45e8e3968a8ca71395af408bbf430a6c2492",
+      "size": 43672
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-codec-sc2730.ko": {
+      "sha256": "302ff677e25b2077eeb5f28fb32f1b437cdc66ba0002c7dd7b90fc3c7459d527",
+      "size": 436152
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-dummy-codec.ko": {
+      "sha256": "9ff7ba80e079f49978342a0335481b887bb3fd83a65e7e7c9ae6d6039db041b2",
+      "size": 13528
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-pa-ucp1301.ko": {
+      "sha256": "dbd9fb85cbc120ca3a76193329da6808c3bb539992b6c27aa068c77acbd9346f",
+      "size": 95840
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-pdm-r2p0.ko": {
+      "sha256": "719457deea970a9451611efe6ce2a2ac4a32d39c9dd6a612be3135567bbc643b",
+      "size": 54552
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-vbc-fe.ko": {
+      "sha256": "b6e5f97544d905e8adb5d65b781827fdb1797aecd24b18202b616bcb443e0ca1",
+      "size": 52056
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/snd-soc-sprd-vbc-v4.ko": {
+      "sha256": "faae87f7f814c8efd1259cfc398e2ce17db8d9bf9c341d3e9081504c881cca39",
+      "size": 1031360
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/spi-sprd-adi.ko": {
+      "sha256": "f228fec84943313ff39e72fbdd2694e7996f8bef0f06aec98ee3735342be09fa",
+      "size": 46440
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/spi-sprd.ko": {
+      "sha256": "63a1ed59ebf1f3b80d3dc7b2de6189b346df123acfb31868b1cd1c018bfc0e1e",
+      "size": 46528
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/spipe.ko": {
+      "sha256": "733e674479bfe5a83ecb063cc871aa6254cebf88a77e840a601f498e2e5a5580",
+      "size": 26128
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/spool.ko": {
+      "sha256": "274c98d84e1c4b569fcc516dcfd871522bbedcbfcae7266eb34036f7b85c7a0b",
+      "size": 34976
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-bc1p2.ko": {
+      "sha256": "d1678b3b6ffe8308c5bcfc6bdb7b3dca970442fc133ec59b3bc7dcc83e7cdfdc",
+      "size": 34216
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-charger-manager.ko": {
+      "sha256": "309f1a47be66d9c4c216ec11b67ed4a4a8dffde6850912f9e19a161cc17bb4e1",
+      "size": 408808
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-compr-2stage-dma.ko": {
+      "sha256": "f382babdc5d2b51062484ffbd899595dd34a47c466d2d71d608c04cd0a2ddfd5",
+      "size": 99584
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-cpufreq-v2.ko": {
+      "sha256": "0f47f0f3b85dff361c52f8e8a0f5b559888b76b962fe3e7b9e91523ea144d8d9",
+      "size": 64408
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-dma.ko": {
+      "sha256": "d375598a20f15bb156038432c1f552691fa03c2ee4c004b7356f9e570039b490",
+      "size": 43080
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-dmabuf.ko": {
+      "sha256": "9438a403e3132fe9ba1ccf542df12b3ba9ccf63f9e03f6c8c6356c06e5141101",
+      "size": 54792
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-dmaengine-pcm.ko": {
+      "sha256": "c3170043a26d2dc06dd13857b4fdb3ba99f298f635241170855f0ea451f975c5",
+      "size": 90144
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-drm.ko": {
+      "sha256": "dde6d8c445500898ddea1089dbf89053415e0b8be5ec0ba6b0d4ec96b73add19",
+      "size": 1474088
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-gsp.ko": {
+      "sha256": "819afedf8b5175f3b128b4709e8e27187f656c1a5c302b636d1a4d2ffde30cac",
+      "size": 911816
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-platform-pcm-routing.ko": {
+      "sha256": "e06b4a74e0cb06dd0aa7bdfba93410a9c823bcd899bf41b62847951527de98e7",
+      "size": 174880
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-pmic-spi.ko": {
+      "sha256": "d9886c841bf7b0ceb4ac2faa7050da047a3f1908b2a3ce5e95ec38f96fc60437",
+      "size": 26720
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-sipc-virt-bus.ko": {
+      "sha256": "f85aa0d0b9ecff4b85e0ff0465b8030177fe3429b852bb9d327d7360199ed6bd",
+      "size": 12352
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd-vsp-pw-domain.ko": {
+      "sha256": "40316c7b799331d897e24d861ae93a3cb83fdd6f83ef2d601c1a03ed0a2b859b",
+      "size": 20936
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_7sreset.ko": {
+      "sha256": "1867f3b05b193d50cd750d005d15a75751684a63b9956e5a6dbd85eedd07cfe6",
+      "size": 24960
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_apipe.ko": {
+      "sha256": "1b47d5173690838b21ea906117f883f0a4af9c8b98fd59775521d10ce18b579b",
+      "size": 42352
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_audcp_boot.ko": {
+      "sha256": "138520432b0846b2e84940c28f176e431ffc8eec89c59972f18b088f9b547202",
+      "size": 23216
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_audcp_dvfs.ko": {
+      "sha256": "dd8bc172496dbfab475b527cd1b89a512014fd3e778a83dfeaa48f7ee96dadac",
+      "size": 81912
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_battery_info.ko": {
+      "sha256": "1a661030b12dcbe52fb6611f5cde1828e4b516615e0a9eb9789d1155d174a108",
+      "size": 39328
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_cache_print.ko": {
+      "sha256": "41c08f3be8e8b8ba8dc659fffc79f2c8c89f53e5e0114e2445e2ebdd0fa49bf0",
+      "size": 15152
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_camera.ko": {
+      "sha256": "3b69f10f95d3241d5d03ab010848f4fbf9c73e419a6526d803cf5dfc2bc7d7a8",
+      "size": 3788640
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_camsys_pw_domain.ko": {
+      "sha256": "a30a948237ae0c35005329e40157f303a3cb863299aafef5e4fd4fd9f2dc8356",
+      "size": 120816
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_cp_dump.ko": {
+      "sha256": "6dfaf175c5310d1327cc566c5610f2a163bb8c2f4b29abc98114a60dd1166ebe",
+      "size": 31888
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_cpp.ko": {
+      "sha256": "6f0fa8f298aaf1c5d21473dd0f44dce3baea7b4ff55f0d15bfbc7003ee68a2cc",
+      "size": 227880
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_flash_drv.ko": {
+      "sha256": "42762c88393edb0d5764af011a1bd615a5a8b5493cc7c7d058b642a3fade3c02",
+      "size": 128560
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_hwspinlock.ko": {
+      "sha256": "34aceeb2c8b8e9daa2928b066834330af6a1c7fa8f1188367afb2810d3ee9500",
+      "size": 17672
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_iq.ko": {
+      "sha256": "9518eee5a549d303aa0ffa15736dc02259ec51073af40dfe134ca66739343701",
+      "size": 34424
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_modem_loader.ko": {
+      "sha256": "c8d3a6ece4a1a83b29c6137828d8253bb8b8709a3d78e690cfd67daecf40ce91",
+      "size": 65328
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_pdbg.ko": {
+      "sha256": "3f85ac49d8f5f0cc514f68112732f3e9f64e0303e21172edc779d871f62c1f81",
+      "size": 96408
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_pmic_syscon.ko": {
+      "sha256": "772fc370102ea782b9a58a339db0dbb01a91e1b0c9017bd1f941379f843020b8",
+      "size": 20024
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_power_manager.ko": {
+      "sha256": "702ec1905948674265d6bd2ef074de5625e914772ed97a0a2951738cd695a1b5",
+      "size": 54136
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_sensor.ko": {
+      "sha256": "8bc5bb050335be4277489eb87836d936f67774e6295393ebce52c26d66b044a3",
+      "size": 172352
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_shm.ko": {
+      "sha256": "418964cef27e838546aa6af89b0d0499c88dfc10798a49492365a304f8ca68ca",
+      "size": 29704
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_sip_svc.ko": {
+      "sha256": "35ce91f01f8ebb41ee01f312702f51854e1bc55d9c9c5c29a4cff6bd56b14261",
+      "size": 31368
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_soc_id.ko": {
+      "sha256": "93e0ef45ed39411451e1599daea9041100100de42929ba4e1be10e5bd1b30780",
+      "size": 22400
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_soc_thm.ko": {
+      "sha256": "c2b5bc32f2125b63622a2c71d556b61dc84e438569429e527546316b1ac4ab43",
+      "size": 15776
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_systimer.ko": {
+      "sha256": "57b7a6ba162a7005592e74d0ea23d058bd84680dfcbc225fe03635db0f52ceb6",
+      "size": 19864
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_tcpm.ko": {
+      "sha256": "664ae0e0465280e9ba53ba46ef8efe6ad644a3e46b4cc42fc84c62b1de1ff325",
+      "size": 172680
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_thermal.ko": {
+      "sha256": "a263ef0c6fb712dc7d8d8adfc9ffe01b0f27b0a85d852c2f4eeaf5ce719c7d12",
+      "size": 25992
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_thermal_ctl.ko": {
+      "sha256": "4a552391d0cccc90af5e175f72eb5e444c727c5e007375dbe59b0a3bcd88012d",
+      "size": 39184
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_time_sync.ko": {
+      "sha256": "5d0bae4aface8e548fb5cdb6353070ffcf0075167472fa3b1fcfdc798f83ae5a",
+      "size": 27864
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_time_sync_cp.ko": {
+      "sha256": "d9b52153b022a14031a65a047cc2579c173a9c16680f5176c1a5c0c34ef13ece",
+      "size": 10560
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_trng.ko": {
+      "sha256": "1c8decbbbde9d029822ae63627a46460ec46bc8999e95b3e88a0fde92fd68f1c",
+      "size": 20888
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_typec_displayport.ko": {
+      "sha256": "5306448ce07236f3db96ffa9180d46ed002c3ad048015cd9a1ffe24c7c74e07c",
+      "size": 29312
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_u_ether.ko": {
+      "sha256": "2cd3fcdaf0b083cb3b316d64dbc6097d85bc62169dd514f3a3bf3c535c5bf0bb",
+      "size": 69192
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_u_serial.ko": {
+      "sha256": "6214a92c473c3ee715edf393cb24187a80feb2b73f3b375ad033630f45cfed2c",
+      "size": 50080
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_uid.ko": {
+      "sha256": "7187eb446bdd3dc4f46e746809dc5c73ff1179538f15638e764aa7d66478f56c",
+      "size": 15256
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_usb_f_rndis.ko": {
+      "sha256": "fe3c6c017449ed9f4b877a33c9c35c59547e0f07d8a30f1d2c99108f1279fd25",
+      "size": 105872
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_usb_f_serial.ko": {
+      "sha256": "ee97472182ba9abaab0158efb2f0ee5f1b1418ee8b3014518f4d66a665c63dbf",
+      "size": 25072
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_usbpinmux.ko": {
+      "sha256": "f866dce40e52ca587d9943e150fbaf9664f8336e70c24ff95f5f168e16e6021c",
+      "size": 17632
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sprd_wdt_fiq.ko": {
+      "sha256": "ee2b060952ca151865b506e2343537f8e8fbc32685c0b7a50f37eda460c5f15a",
+      "size": 33064
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/switch_class.ko": {
+      "sha256": "bd37b6302846d0e9ac9e3ee36c5d11a01d3a62843f760f3bbc18065f900e2d25",
+      "size": 22200
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/sysdump.ko": {
+      "sha256": "fee30069c3a06e5fee433370f90b2d9f53823d8be020c3c69f5ade7ac3815977",
+      "size": 223240
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/system_heap.ko": {
+      "sha256": "e0552b831a42dd1634602a01cd680f98b9940838ced68b0b7ad761b6f5ae6a0c",
+      "size": 43672
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/thd.ko": {
+      "sha256": "a92303a5d4204a704a5eca886712f165d6635363856c3205079178f321a73236",
+      "size": 84064
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/timer-sprd.ko": {
+      "sha256": "b73c4b9f056661db02a0cf6195f7f4c3dbcf2000d8643e92d00b62a880e74c6b",
+      "size": 18888
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tkv.ko": {
+      "sha256": "b8016ea611dc23b4ed2d84e4a42f6769abb2a9c95062ca7e8650c5ce178e178d",
+      "size": 21656
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tkv_recovery.ko": {
+      "sha256": "5d0d0afaa5ac82860eaae8e320784e62f3e9ae08ea192130c87a8e868536f361",
+      "size": 21816
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tnek.ko": {
+      "sha256": "5355af9c2478fd3302f48fd35a14a4d04fa6f115a5ef405ee85c1d9298b1671f",
+      "size": 32488
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran-bias.ko": {
+      "sha256": "3358b375b0ab848ea0ba86c4030277ca2b4c0a051d257366bb76bfff57915126",
+      "size": 16952
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran-proc-bootdevice-mod.ko": {
+      "sha256": "d5a56578ade8cf80508cdf363e3e89a299275e58a9eab76a1f0dab2ebdcd260a",
+      "size": 98976
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_auto_test.ko": {
+      "sha256": "87e98a04e7a3446395bbad9b7e517978a89072eedf535ac1c14984690dca6ea1",
+      "size": 46976
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_charge_class.ko": {
+      "sha256": "9584c04dde31045c182d90f97d0b2faee46709467e7335b0734929962bb08ac2",
+      "size": 31888
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_charger.ko": {
+      "sha256": "144b46238075210ab13a125a2da4c5897ef2ce65230b7f07da988d26a2231501",
+      "size": 127448
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_hwinfo.ko": {
+      "sha256": "53b011b0fb158ec59a95276327efa322ab6f837db4f73078e6e0f0970f06c709",
+      "size": 23600
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_mm_collect.ko": {
+      "sha256": "2d5850990cd0092b0a53d0af879f70e9860bf2c56a04dd316a56fce0d3502a0b",
+      "size": 80576
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_readAhead.ko": {
+      "sha256": "78db22e1a644f6ddab5af23f2891da14fb12c2eb24ae006e80dc91589229ee6e",
+      "size": 12832
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_rhi.ko": {
+      "sha256": "8dff4bbfb6b1975e47d8c1df24dc44e22515430e08df63b224fb0f430889fc9f",
+      "size": 68744
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_temp_forecast.ko": {
+      "sha256": "06639c4afcea43c671b9fd876066263622586dc0f4f3d41223f9f81e34f8c9cb",
+      "size": 26880
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tran_turbo.ko": {
+      "sha256": "53bafcea848facd429d48b79e839a40c0986bf5b8c7b491d0fd47ae257fb4b5d",
+      "size": 526448
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/tranbootprof.ko": {
+      "sha256": "25cc3035db408fd4a0a8553dc77d826b59a7d251a420462ea7be1ad20bfee7a5",
+      "size": 40560
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/transsion_resmonitor.ko": {
+      "sha256": "a77aeeba0d5ddf26e191dcbe09b1117c971a036e2b25334cf3ef7f05487540e7",
+      "size": 21432
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/transsion_trancare.ko": {
+      "sha256": "ddc64d1ed695f7bd391182c0163ad8517763c5232461248b6658f646d1977d1b",
+      "size": 108840
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-ipc.ko": {
+      "sha256": "0221f81214fc279f69a32ebdfea1ef08f0cd3f316f003fa9537c14d2789f3c41",
+      "size": 91840
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-irq.ko": {
+      "sha256": "fc4668ef738006699783ef66186de1e92309492116769d3be60d64eaa8cd266d",
+      "size": 41280
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-log.ko": {
+      "sha256": "6bf407b929d005943947e2c1d37babfee1236d8d3666a6df690b2b943e562703",
+      "size": 44904
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-pm.ko": {
+      "sha256": "77db29587ecdc314ccf212aed12db8af4b86cfdc7b9a1a32f0b19f8f98419082",
+      "size": 14024
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-tui.ko": {
+      "sha256": "e1d6e84b0fce60b56c558f37ce460821b36d7572d2d00cec27bc1866e31de201",
+      "size": 24984
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty-virtio.ko": {
+      "sha256": "6a933018380cb14d8a912af14498a74f2a46099aebfeb17cf669d11bcdf5471d",
+      "size": 35352
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/trusty.ko": {
+      "sha256": "894a8e8ccf02943b3b793a23c0cf025abdfb915e60cddd0959a968d3ad475e63",
+      "size": 60680
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ufs_sprd.ko": {
+      "sha256": "fa2e995fd8e4d87f2ba8163e950584bbbdfea4a8a93f7427508cb8350430b143",
+      "size": 358048
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/ums9230-clk.ko": {
+      "sha256": "5c76f500d4efb6aeb4eaf7c85ba061420b2902255f5e9e9342fcec1bdb6e24f6",
+      "size": 334816
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/unisoc-iommu.ko": {
+      "sha256": "622cf85e57c9821188c2a66f72434b27bac6d9c80b0e4a4e99b6542e561f47f2",
+      "size": 168784
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/unisoc-mailbox.ko": {
+      "sha256": "572a7a3beacbaf08372baf41a3b282b1ccde5f4f7828092dba7286056737798e",
+      "size": 64048
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/unisoc-sched.ko": {
+      "sha256": "7d10c9e29619eb0ef9a210205c9bb18003b08afb6f17fc30eb6977fb2dd7103a",
+      "size": 403008
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/unisoc_mm_emem.ko": {
+      "sha256": "3a8d28fec868b29cad6c973b17f46ec8fee3696c02584d2f34cadbc6cbfd0991",
+      "size": 31808
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/unisoc_mm_reclaim.ko": {
+      "sha256": "4e0d04c176324f239d53fdb0a51dce6f946e7dcd532d03bc07e4985beaa9dd7a",
+      "size": 57088
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/usb_f_vser.ko": {
+      "sha256": "c0016a911d2a949e02d9a242a7ef2414ba9199db6bcae4458ba84ed306197aad",
+      "size": 97008
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/vpu.ko": {
+      "sha256": "1c68c593a66ebd4942d490485846e52f1d3f65349789ef2a56645d3b8e3709c5",
+      "size": 142960
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/zram.ko": {
+      "sha256": "cc5010e3fd1a4ad6ead7fbb86bf6bc8507d9dfa3a078e106a8c679defc6c67ee",
+      "size": 410088
+    },
+    "prebuilt/vendor_ramdisk/lib/modules/zsmalloc.ko": {
+      "sha256": "b437eb289480fc8c86d891a22014a784492ddfcf6f68c0acda5a2d0cbeec5812",
+      "size": 81376
+    }
+  },
+  "hardware": "ums9230_S685LNV",
+  "header_version": 4,
+  "kernel_release": "5.15.178-android13-8-00009-g18a89f1307e2-ab13471816",
+  "page_size": 4096,
+  "source_images": {
+    "boot_a.bin": {
+      "sha256": "0da94ce8aa7765f9608a9d73a53191ccca6649aaf3c4edf9432b2c2c5960f95b",
+      "size": 67108864
+    },
+    "dtbo_a.bin": {
+      "sha256": "10d818c0831246fa954ebee8155207cb37a1ebe1de7b799d6d5cbe8d54d60539",
+      "size": 8388608
+    },
+    "init_boot_a.bin": {
+      "sha256": "5d1a70760ad1f752c729ce3b8a1c0e99cfd12762955c4771ac803a15fac21eb7",
+      "size": 8388608
+    },
+    "vendor_boot_a.bin": {
+      "sha256": "41986bbc44fda0687c758ae01077877e4ea4f07e3858f21a6215ac6950945347",
+      "size": 104857600
+    }
+  },
+  "vendor_boot_partition_size": 104857600,
+  "vendor_ramdisk_compression": "lz4_legacy",
+  "vendor_ramdisk_size": 34593669,
+  "vendor_ramdisk_type": "PLATFORM"
+}

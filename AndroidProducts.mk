@@ -6,9 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_tssi.mk
+    $(LOCAL_DIR)/twrp_S685LN.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_tssi-user \
-    omni_tssi-userdebug \
-    omni_tssi-eng
+    twrp_S685LN-eng

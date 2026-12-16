@@ -7,6 +7,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),tssi)
+ifeq ($(TARGET_DEVICE),S685LN)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif
