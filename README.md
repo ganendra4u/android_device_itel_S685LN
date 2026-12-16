@@ -62,6 +62,9 @@ Restore the matching stock `vendor_boot_a.bin` to the same partition if needed.
 
 ## Validation status
 
+The [CI build and image validation passed](https://github.com/ganendra4u/mbgku/actions/runs/49802420275).
+The image is available as artifact `TWRP-S685LN-vendor_boot-6` in that run.
+
 Build validation and boot validation are separate. A successful CI build does
 not confirm that the UI, touch, ADB/MTP, fastbootd, slot switching, or backups
 work on hardware. These require an actual device test.
