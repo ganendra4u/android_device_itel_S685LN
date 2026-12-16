@@ -22,10 +22,9 @@ def cpio_files(data):
     files = {}
     offset = 0
     while offset + 110 <= len(data):
-        if not data[offset:].strip(b'\0'):
+        if data[offset:offset + 6] not in (b'070701', b'070702'):
+            require(not data[offset:].strip(b'\0'), f'Invalid CPIO entry at {offset}')
             break
-        require(data[offset:offset + 6] in (b'070701', b'070702'),
-                f'Invalid CPIO entry at {offset}')
         fields = [int(data[offset + 6 + i * 8:offset + 14 + i * 8], 16)
                   for i in range(13)]
         size, name_size = fields[6], fields[11]
