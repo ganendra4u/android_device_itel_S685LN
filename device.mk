@@ -32,7 +32,6 @@ PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-service \
     bootctrl.default.recovery \
     fastbootd \
-    modprobe.recovery \
     update_engine_sideload
 
 # Copy stock modules without stripping or regenerating their dependency order.

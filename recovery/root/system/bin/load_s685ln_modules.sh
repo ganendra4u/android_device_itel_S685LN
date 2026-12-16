@@ -9,4 +9,4 @@ while IFS= read -r module; do
     set -- "$@" "$module"
 done < /lib/modules/modules.load.recovery
 
-/system/bin/modprobe -a -d /lib/modules "$@"
+/system/bin/toolbox modprobe -a -d /lib/modules "$@"
